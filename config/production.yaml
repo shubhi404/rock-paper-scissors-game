@@ -1,0 +1,24 @@
+apiServer:
+  port: 8080
+  publicHost: rock-paper-scissors-shubhi.serverpod.space
+  publicPort: 443
+  publicScheme: https
+
+insightsServer:
+  port: 8081
+  publicHost: rock-paper-scissors-shubhi.serverpod.space
+  publicPort: 443
+  publicScheme: https
+
+webServer:
+  port: 8082
+  publicHost: rock-paper-scissors-shubhi.serverpod.space
+  publicPort: 443
+  publicScheme: https
+
+sessionLogs:
+  persistentEnabled: false
+  consoleEnabled: true
+  consoleLogFormat: json
+
+maxRequestSize: 524288

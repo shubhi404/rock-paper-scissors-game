@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="header">
+      <div class="badge">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Connecting…</span>
+      </div>
+      <h1>Rock Paper Scissors</h1>
+      <p class="subtitle">Choose your move (keys 1, 2, 3 — or 0 to Quit Game)</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-card">
+        <span class="score-label">Your Score</span>
+        <span class="score-value player" id="playerScore">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Draws</span>
+        <span class="score-value draw" id="draws">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-label">Computer Score</span>
+        <span class="score-value computer" id="computerScore">0</span>
+      </div>
+    </section>
+
+    <section class="arena" aria-label="Match Arena">
+      <div class="fighter">
+        <span class="fighter-label">You chose</span>
+        <div class="choice-bubble" id="playerMoveBubble">❔</div>
+        <span class="choice-name" id="playerMoveName">—</span>
+      </div>
+      <div class="vs-badge">VS</div>
+      <div class="fighter">
+        <span class="fighter-label">Computer chose</span>
+        <div class="choice-bubble" id="computerMoveBubble">❔</div>
+        <span class="choice-name" id="computerMoveName">—</span>
+      </div>
+    </section>
+
+    <div class="result-banner" id="resultBanner" role="status" aria-live="polite">
+      Pick Rock, Paper, or Scissors to start playing!
+    </div>
+
+    <section class="controls" aria-label="Choose your move">
+      <button class="move-btn" data-choice="1" id="btnRock">
+        <span class="move-key">1</span>
+        <span class="move-emoji">🪨</span>
+        <span class="move-label">Rock</span>
+      </button>
+      <button class="move-btn" data-choice="2" id="btnPaper">
+        <span class="move-key">2</span>
+        <span class="move-emoji">📄</span>
+        <span class="move-label">Paper</span>
+      </button>
+      <button class="move-btn" data-choice="3" id="btnScissors">
+        <span class="move-key">3</span>
+        <span class="move-emoji">✂️</span>
+        <span class="move-label">Scissors</span>
+      </button>
+    </section>
+
+    <section class="actions">
+      <button class="secondary-btn" id="btnReset">Reset Score</button>
+      <button class="danger-btn" id="btnQuit">0 · Quit Game</button>
+    </section>
+
+    <section class="history-card" aria-label="Recent rounds">
+      <div class="history-header">
+        <h2>Recent Rounds</h2>
+        <span class="round-count" id="totalRounds">0 rounds</span>
+      </div>
+      <ul class="history-list" id="historyList">
+        <li class="history-empty">No rounds played yet.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      Powered by Serverpod 4 · Migrated from <code>RockPaperScissor.cpp</code>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop hidden" id="finalModal" role="dialog" aria-modal="true" aria-labelledby="finalTitle">
+    <div class="modal">
+      <h2 id="finalTitle">Final Results</h2>
+      <p class="final-winner" id="finalWinnerMessage">The Game Ends in a Tie!</p>
+      <div class="final-stats">
+        <div>
+          <span class="stat-label">Your Wins</span>
+          <strong class="player" id="finalPlayerWins">0</strong>
+        </div>
+        <div>
+          <span class="stat-label">Draws</span>
+          <strong class="draw" id="finalDraws">0</strong>
+        </div>
+        <div>
+          <span class="stat-label">Computer Wins</span>
+          <strong class="computer" id="finalComputerWins">0</strong>
+        </div>
+      </div>
+      <p class="farewell" id="finalFarewell">Thank you for playing!</p>
+      <button class="primary-btn" id="btnPlayAgain">Play Again</button>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

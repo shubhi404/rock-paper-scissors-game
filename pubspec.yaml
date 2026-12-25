@@ -1,0 +1,12 @@
+name: rock_paper_scissors_server
+description: Serverpod 4 server for Rock Paper Scissors game (migrated from RockPaperScissor.cpp).
+version: 1.0.0
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  serverpod: ^4.2.0
+
+dev_dependencies:
+  lints: '>=5.0.0 <7.0.0'
