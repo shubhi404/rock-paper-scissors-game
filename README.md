@@ -6,9 +6,9 @@ This is one of my early projects as I explore the world of programming and devel
 
 Play against the computer, keep track of your scores, explore your recent rounds and see who comes out on top!
 
-🎮 Play the Live Demo!
+Play the Live Demo!
 
-##  Live Demo
+## 🎮 Live Demo
 
 [Play Rock Paper Scissors] (https://rock-paper-scissors-shubhi.serverpod.space/)
 
