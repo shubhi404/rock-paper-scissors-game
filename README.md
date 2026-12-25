@@ -1,2 +1,38 @@
-# rock-paper-scissors-game
-A browser-based Rock Paper Scissors game built using Dart and Serverpod.
+# ✊ Rock Paper Scissors
+
+My take on the classic Rock Paper Scissors game!
+
+This is one of my early projects as I explore the world of programming and development. I wanted to experiment with building an interactive game and understand how its different components come together.
+
+## 🎮 Live Demo
+
+[Play Rock Paper Scissors] (https://rock-paper-scissors-shubhi.serverpod.space/)
+
+## ✨ Features
+
+- Play Rock Paper Scissors against the computer.
+- Keep track of player and computer scores.
+- Track draws across rounds.
+- View recent rounds and their results.
+- See the final game outcome.
+- Play again and try your luck!
+
+## 🛠️ Built With
+
+- Dart
+- Serverpod
+- Other technologies used in the project
+
+## 💡 A Little About the Process
+
+I'm currently at the beginning of my coding journey, and this project was an opportunity to explore, experiment and learn by building something.
+
+I used **Antigravity** as my development environment, along with **ChatGPT** to brainstorm ideas, work through prompts and understand different parts of the development process.
+
+There's still a lot for me to learn, but this is one of the small steps I'm taking along the way!
+
+## 👩‍💻 Creator
+
+Shubhi Jain
+
+It's a small creation, but it means something to me. It's a reminder that every new endeavour starts with the willingness to try ♡
