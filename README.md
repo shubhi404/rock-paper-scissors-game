@@ -34,20 +34,25 @@ There's still a lot for me to learn, but this is one of the small steps I'm taki
 ## 📸 Screenshots
 
 ### Homepage
+
 ![Homepage](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/homepage.png)
 
 ### Recent Rounds
+
 ![Recent Rounds](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/recent-rounds.png)
 
 ### Game Outcomes
 
 **Draw**
+
 ![Draw](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/draw.png)
 
 **Player Wins**
+
 ![Player Wins](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/player-wins.png)
 
 **Computer Wins**
+
 ![Computer Wins](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/computer-wins.png)
 
 
