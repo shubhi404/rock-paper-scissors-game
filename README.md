@@ -61,7 +61,7 @@ There's still a lot for me to learn, but this is one of the small steps I'm taki
 ![Computer Wins](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/computer-wins.png)
 
 
-## 👩‍💻 Creator
+##  Creator
 
 Shubhi Jain
 
