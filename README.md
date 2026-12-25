@@ -1,4 +1,4 @@
-# ✊ Rock Paper Scissors
+#  Rock Paper Scissors
 
 My take on the classic Rock Paper Scissors game!
 
@@ -8,11 +8,11 @@ Play against the computer, keep track of your scores, explore your recent rounds
 
 Play the Live Demo!
 
-## 🎮 Live Demo
+##  Live Demo
 
 [Play Rock Paper Scissors] (https://rock-paper-scissors-shubhi.serverpod.space/)
 
-## ✨ Features
+##  Features
 
 - Play Rock Paper Scissors against the computer.
 - Keep track of player and computer scores.
@@ -21,14 +21,14 @@ Play the Live Demo!
 - See the final game outcome.
 - Play again and try your luck!
 
-## 🛠️ Built With
+##  Built With
 
 - Dart
 - Serverpod
 - Antigravity
 - Chatgpt
 
-## 💡 A Little About the Process
+##  A Little About the Process
 
 I'm currently at the beginning of my coding journey, and this project was an opportunity to explore, experiment and learn by building something.
 
@@ -36,7 +36,7 @@ I used **Antigravity** as my development environment, along with **ChatGPT** to 
 
 There's still a lot for me to learn, but this is one of the small steps I'm taking along the way!
 
-## 📸 Screenshots
+##  Screenshots
 
 ### Homepage
 
