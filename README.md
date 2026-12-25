@@ -4,7 +4,11 @@ My take on the classic Rock Paper Scissors game!
 
 This is one of my early projects as I explore the world of programming and development. I wanted to experiment with building an interactive game and understand how its different components come together.
 
-## 🎮 Live Demo
+Play against the computer, keep track of your scores, explore your recent rounds and see who comes out on top!
+
+🎮 Play the Live Demo!
+
+##  Live Demo
 
 [Play Rock Paper Scissors] (https://rock-paper-scissors-shubhi.serverpod.space/)
 
