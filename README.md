@@ -31,20 +31,24 @@ I used **Antigravity** as my development environment, along with **ChatGPT** to 
 
 There's still a lot for me to learn, but this is one of the small steps I'm taking along the way!
 
-
-
 ## 📸 Screenshots
 
 ### Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/homepage.png)
 
 ### Recent Rounds
-![Recent Rounds](screenshots/recent-rounds.png)
+![Recent Rounds](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/recent-rounds.png)
 
 ### Game Outcomes
-![Draw](screenshots/draw.png)
-![Player Wins](screenshots/player-wins.png)
-![Computer Wins](screenshots/computer-wins.png)
+
+**Draw**
+![Draw](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/draw.png)
+
+**Player Wins**
+![Player Wins](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/player-wins.png)
+
+**Computer Wins**
+![Computer Wins](https://raw.githubusercontent.com/Shubhi404/rock-paper-scissors-game/main/computer-wins.png)
 
 
 ## 👩‍💻 Creator
