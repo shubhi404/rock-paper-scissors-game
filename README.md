@@ -25,7 +25,8 @@ Play the Live Demo!
 
 - Dart
 - Serverpod
-- Other technologies used in the project
+- Antigravity
+- Chatgpt
 
 ## 💡 A Little About the Process
 
