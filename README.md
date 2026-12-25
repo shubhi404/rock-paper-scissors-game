@@ -65,4 +65,4 @@ There's still a lot for me to learn, but this is one of the small steps I'm taki
 
 Shubhi Jain
 
-It's a small creation, but it means something to me. It's a reminder that every new endeavour starts with the willingness to try ♡
+It's a small creation, but it means something to me. It's a reminder that every new endeavour starts with taking the first small step ♡
