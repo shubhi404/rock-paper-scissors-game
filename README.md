@@ -32,7 +32,7 @@ Play the Live Demo!
 
 I'm currently at the beginning of my coding journey, and this project was an opportunity to explore, experiment and learn by building something.
 
-I used **Antigravity** as my development environment, along with **ChatGPT** to brainstorm ideas, work through prompts and understand different parts of the development process.
+I used **Antigravity** as my development environment,C++ as my working language, along with **ChatGPT** to brainstorm ideas, work through prompts and understand different parts of the development process.
 
 There's still a lot for me to learn, but this is one of the small steps I'm taking along the way!
 
